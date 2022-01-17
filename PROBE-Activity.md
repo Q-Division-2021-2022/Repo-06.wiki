@@ -19,6 +19,6 @@
 <tr>
 <td>3.</td>
 <td>Control System (Joystick)</td>
-<td>Involves Linkage mechanism where two ROCKERs are used to make the joystick rotate upto 180degrees in 4 directions</td>
+<td>Involves Linkage mechanism where two ROCKERs are used to make the joystick 180 in all 4 directions</td>
 </tr>
 </table>
