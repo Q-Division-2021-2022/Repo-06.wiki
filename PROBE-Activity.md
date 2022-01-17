@@ -4,25 +4,30 @@
 <tr>
 <th>Sl.No</th>
 <th>Function</th>
-<th>Mechanism</th>
+<th>Mechanism Name</th>
+<th>Mechanism Description</th>
 </tr>
 <tr>
 <td>1.</td>
 <td>Rotating Launcher/launchpad</td>
+<td>Linkage mechanism</td>
 <td>Involes Linkage mechanism where a crank is used to make it rotate 360degrees.</td>
 </tr>
 <tr>
 <td>2.</td>
 <td>Aiming launcher.</td>
+<td>Linkage mechanism</td>
 <td>Involves Linkage mechanism where a ROCKER is used to rotate the arm 180degrees.</td>
 </tr>
 <tr>
 <td>3.</td>
 <td>Control System (Joystick)</td>
+<td>Linkage mechanism</td>
 <td>Involves Linkage mechanism where two ROCKERs are used to make the joystick 180 in all 4 directions</td>
 </tr>
 </table>
 <br>
+
 <h2>Explanation :</h2>
 <p>We have identified 2 primary functions. </p>
 <li>Launching the rocket</li>
