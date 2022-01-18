@@ -10,8 +10,8 @@
 <tr>
 <td>1.</td>
 <td>Rotating Launcher/launchpad</td>
-<td>Linkage mechanism</td>
-<td>Involes Linkage mechanism where a crank is used to make it rotate 360degrees.</td>
+<td>Rack and pinion mechanism</td>
+<td>Involes Rack and pinion mechanism where a DC motor is connected to the rack and pinion to make the launcher rotate 360degrees.</td>
 </tr>
 <tr>
 <td>2.</td>
