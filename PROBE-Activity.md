@@ -33,7 +33,7 @@
 <li>Launching the rocket</li>
 <li>Controlling the model</li>
 <br>
-<p>The launching part involves the LINKAGE MECHANISM where a ROCKER is used for rotation of the arm used to aim the rocket and a CRANK which is used to make the launcher rotate 360degrees.</p>
+<p>The launching part involves the linkage mechanism where a ROCKER is used for rotation of the arm used to aim the rocket and Rack and pinion mechnaism (DC motor) which is used to make the launcher rotate 360degrees.</p>
 
 <p>The controlling is done using a joystick which involves LINKAGE MECHANISM where two ROCKERs are used to 
 Make the joystick move up to 180degrees in all 4 directions.</p>
